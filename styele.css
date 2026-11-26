@@ -43,3 +43,12 @@ button:hover {
     background-color: #2f4858;
     color: #FFFFFF;
 }
+body {
+    background-color: white;
+    color: black;
+}
+
+body.modo-escuro {
+    background-color: #222;
+    color: white;
+}
